@@ -1,0 +1,7 @@
+{
+  "name": "Language Mentor Pro",
+  "description": "An interactive AI-powered language tutor with real-time feedback, lesson modes, and live voice conversations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
